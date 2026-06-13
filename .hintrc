@@ -11,6 +11,6 @@
         ]
       }
     ],
-    "disown-opener": "off"
+    "no-inline-styles": "off"
   }
 }
